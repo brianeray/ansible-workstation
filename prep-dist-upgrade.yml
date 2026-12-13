@@ -5,7 +5,7 @@
 - name: Play to prep for a distribution upgrade
   hosts: localhost
   roles:
-    # FIXME dbvisualizer_remove
+    - dbvisualizer_remove
     - epson_scanner_remove
     # FIXME bump tasks + vars > 24.04
     # should always come last:

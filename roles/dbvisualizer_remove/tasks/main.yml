@@ -1,0 +1,10 @@
+---
+# Remove the package
+- name: Remove it, preserving config
+  ansible.builtin.apt:
+    name: dbvis
+    state: absent
+    purge: false
+
+# There is no apt repo for this. The deb is downloaded from DbVis and
+# installed directly.
