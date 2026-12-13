@@ -7,6 +7,5 @@
   roles:
     - dbvisualizer_remove
     - epson_scanner_remove
-    # FIXME bump tasks + vars > 24.04
     # should always come last:
     - dist_upgrade
