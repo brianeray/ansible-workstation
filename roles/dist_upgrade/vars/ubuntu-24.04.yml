@@ -1,4 +1,4 @@
 ---
-# jammy/22.04 to ...
-dist_release_target: "noble"
-dist_version_target: "24.04"
+# noble numbat/24.04 to ...
+dist_release_target: "Resolute Raccoon"
+dist_version_target: "26.04"
