@@ -2,9 +2,6 @@
 - name: Play to reinstall and reconfig items stripped by pre-dist-upgrade.yml
   hosts: localhost
   roles:
-    - vscode
-    - kubernetes
-    - matrix
-    - terraform
-    - helm
+    # TODO Bump versions on these
+    - dbvisualizer
     - epson_scanner
