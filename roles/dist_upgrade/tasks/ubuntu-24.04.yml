@@ -65,7 +65,7 @@
       register: odd_pkgs_2
       changed_when: false
 
-    - name: Manual removal of non-distro and inconsistent packages
+    - name: Remove/downgrade non-distro or inconsistent packages (including ESM)
       ansible.builtin.pause:
         prompt: |
 
@@ -73,6 +73,9 @@
 
           {{ odd_pkgs_1.stdout }}
           {{ odd_pkgs_2.stdout }}
+
+          *** You may need to revert or downgrade ESM-suppplied packages. ***
+          https://bugs.launchpad.net/ubuntu/+source/ubuntu-release-upgrader/+bug/2084208
 
 - name: Remove old configuration files
   ansible.builtin.command:
