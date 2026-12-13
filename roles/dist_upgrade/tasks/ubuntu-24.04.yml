@@ -74,7 +74,8 @@
           {{ odd_pkgs_1.stdout }}
           {{ odd_pkgs_2.stdout }}
 
-          *** You may need to revert or downgrade ESM-suppplied packages. ***
+          *** Pending patch(es) revert or downgrade ESM-suppplied packages. ***
+          https://bugs.launchpad.net/ubuntu/+source/ubuntu-release-upgrader/+bug/2168979
           https://bugs.launchpad.net/ubuntu/+source/ubuntu-release-upgrader/+bug/2084208
 
 - name: Remove old configuration files
